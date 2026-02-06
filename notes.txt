@@ -85,5 +85,9 @@ en Git Creamos el repositorio y ejecutamos las lineas que nos da git para agrega
 >git init
 >git add . //para agregar todo lo hay en la carpeta
 //Aqui para hacer el push primero conectamos con el repositorio de esta manera 
->git remote set-url origin https://D4arag0n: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@github.com/D4arag0n/UpTask_FrontEnd.git
+>git remote set-url origin (url con el token)
 >git push -u origin main
+
+//una vez en git el proyecto fron, haremos deplyment en Vercel 
+//vercel.com
+//Conectamos con Git y tenemos que agregar un archivo mas al proyecto que se llama vercel.json (Revisarlos para ver contenido)
