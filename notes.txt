@@ -1,0 +1,86 @@
+Creamos el proyecto 
+>npm create vite@latest
+
+Limpiamos el proyecto, solo dejamos los archivos index.css y main.tsx
+
+Instalamos TailwindCSS
+
+Instalamos React-Router-Dom
+>npm i react-router-dom
+
+Creamos el archivo router.tsx
+
+===============
+Habilitar que las urls de los archivos a nuestros proyecto sean mas cortas, esto se hace en dos archivos
+vite.config.ts y tsconfig.json
+Primero instalamos
+>npm i -D @types/node
+
+y en vite.config.ts agregamos
+import { fileURLToPath, URL} from 'node:url' y tambien la siguiente linea 
+resolve: {
+    alias:{
+      '@': fileURLToPath(new URL('./src', import.meta.url))
+    }
+    
+  }
+
+En el archivo tsconfig.app.json (en mi caso fue en este archivo) agregamos las siguientes lineas
+    "baseUrl": "src",
+    "paths": {
+      "@/components/*" : ["components/*"],
+      "@/views/*" : ["views/*"],
+      "@/layouts/*" : ["layouts/*"]
+    },
+================
+Instalamos las siguientes dependencias
+>npm i @headlessui/react @heroicons/react (estas dependiencias se instalaron para, usar el menu de amburguesa)
+
+Instalamos React Hook Form para manejo de formularios
+>npm i react-hook-form
+
+Instalamos Zod para los types
+>npm i zod
+
+Instalamos axios
+>npm i axios
+
+================Notificaciones con Toastify==========
+Instalamos la dependencias 
+>npm i react-toastify
+
+=============React Query===========
+>npm i @tanstack/react-query
+Para usar React Query, en el archivo main.tsx hacemos uso de de los componentes
+correspondientes para poder usarlo
+Aqui esta la documentacion https://tanstack.com/query/latest/docs/framework/react/installation
+
+Instalamos las Dev Tools de React Query
+>npm i @tanstack/react-query-devtools
+
+El componente de esta libreria se usa en el archivo main.tsx
+===============
+Instalamos esta libreria, la usamos para recibir el codigo de 6 digitos
+Esta libreria la usamos en el componente de ConfirmAccountView.tsx
+>npm i @chakra-ui/pin-input
+
+
+=======Tailwind Forms======
+Instalamos esta libreria para poder usar correctamente un componente que se nos pasó en el curso
+>npm i @tailwindcss/forms
+
+==========Drag & Drop Libreria=======
+Esta libreria es para poder agarrar y soltar un elemento en nuestro front
+lo obtenemos y vemos ejemplos en el siguiente link
+https://dndkit.com/
+//Instalación
+Instalamos con el siguiente comando
+>npm install @dnd-kit/core 
+y en este caso lo usamos en el siguiente archivo
+TaskCard.tsx, TaskList.tsx, DropTask.tsx
+
+==========Deployment del proyecto Front============
+Agregamos el proyecto a git
+en Git Creamos el repositorio y ejecutamos las lineas que nos da git para agregar el proyecto el repositorio
+>git init
+>git . //para agregar todo lo hay en la carpeta
